@@ -1,0 +1,231 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    
+    /* Fonte e cores base */
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fffaf8;
+    color: #3b2e2e;
+    line-height: 1.7;
+    font-size: 16px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    }
+    
+    /* Container principal */
+    main.section {
+    flex-grow: 1;
+    max-width: 900px;
+    margin: 40px auto 80px auto;
+    padding: 0 20px;
+    }
+    
+    /* Header estilizado */
+    header {
+    background: linear-gradient(135deg, #f5cac3 0%, #f2b5a6 100%);
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(195, 140, 130, 0.35);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    }
+    
+    header h1 {
+    font-size: 3.6rem;
+    font-weight: 700;
+    color: #6f3b3b;
+    text-shadow: 1px 1px 3px #e0b4b4;
+    letter-spacing: 1.3px;
+    }
+    
+    header p {
+    margin-top: 8px;
+    font-size: 1.3rem;
+    color: #4a2e2e;
+    font-style: italic;
+    font-weight: 500;
+    }
+    
+    /* Navegação */
+    nav ul {
+    margin-top: 25px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-weight: 600;
+    }
+    
+    nav a {
+    text-decoration: none;
+    color: #6f3b3b;
+    font-size: 1.1rem;
+    padding: 6px 18px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    
+    nav a:hover,
+    nav a:focus {
+    background-color: #6f3b3b;
+    color: #fffaf8;
+    box-shadow: 0 0 15px #bd7a74aa;
+    }
+    
+    /* Imagem de perfil */
+    .profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 30px auto 40px auto;
+    box-shadow: 0 10px 20px rgba(112, 51, 51, 0.35);
+    border: 6px solid #f5cac3;
+    transition: transform 0.35s ease;
+    }
+    
+    .profile-img:hover {
+    transform: scale(1.05);
+    }
+    
+    /* Galeria de imagens */
+    .image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0 50px 0;
+    }
+    
+    .image-gallery img {
+    max-width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .image-gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.22);
+    }
+    
+    /* Títulos */
+    h2 {
+    font-size: 2.8rem;
+    color: #7d4e4e;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 0 1px 2px #c4a9a9;
+    }
+    
+    h3 {
+    font-size: 1.8rem;
+    color: #a05c5c;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f2b5a6;
+    padding-bottom: 8px;
+    }
+    
+    /* Parágrafos e listas */
+    p {
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    text-align: justify;
+    }
+    
+    ul {
+    list-style: inside disc;
+    margin-left: 18px;
+    margin-bottom: 18px;
+    max-width: 600px;
+    line-height: 1.5;
+    }
+    
+    li {
+    margin-bottom: 10px;
+    }
+    
+    /* Links nas listas especiais */
+    .link-list li {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    }
+    
+    .link-list a {
+    color: #823636;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    }
+    
+    .link-list a:hover,
+    .link-list a:focus {
+    border-color: #823636;
+    }
+    
+    /* Links normais */
+    a {
+    color: #823636;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    }
+    
+    a:hover,
+    a:focus {
+    color: #542727;
+    text-decoration: underline;
+    }
+    
+    /* Footer */
+    footer {
+    background-color: #f5cac3;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #6f3b3b;
+    box-shadow: inset 0 2px 6px #d9a8a8;
+    margin-top: auto;
+    user-select: none;
+    }
+    
+    /* Responsividade simples */
+    @media (max-width: 768px) {
+    header h1 {
+    font-size: 2.8rem;
+    }
+    header p {
+    font-size: 1rem;
+    }
+    nav ul {
+    flex-direction: column;
+    gap: 15px;
+    }
+    main.section {
+    margin: 30px 15px 60px 15px;
+    }
+    .image-gallery {
+    flex-direction: column;
+    gap: 20px;
+    }
+    .image-gallery img {
+    max-width: 100%;
+    }
+    .profile-img {
+    width: 180px;
+    height: 180px;
+    }
+    }
+    
